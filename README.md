@@ -23,7 +23,14 @@ Este projeto propõe uma solução prática usando **MongoDB, Streamlit e Docker
 
 ## ⚙️ Como Rodar
 ```bash
-git clone https://github.com/seu-usuario/eshop-brasil-bd-bigdata.git
-cd eshop-brasil-bd-bigdata
+git clone https://github.com/winicius482/eshop-brasil-mongodb.git
+cd eshop-brasil-mongodb
 docker-compose up -d
 streamlit run app.py
+```
+
+---
+
+## 👤 Autor
+
+**Winicius César** · [LinkedIn](https://www.linkedin.com/in/winicius-cesar) · [Portfólio](https://portfoliowinicius.vercel.app)
